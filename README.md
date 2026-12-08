@@ -46,9 +46,6 @@ The diagram shows logical Service-to-pod connectivity; the demonstration's `kube
 
 ## Repository structure
 
-
-## Repository structure
-
 ```text
 .
 ├── terraform/
