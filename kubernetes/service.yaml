@@ -6,7 +6,7 @@ metadata:
 spec:
   type: ClusterIP
   selector:
-    app: cloudops-web
+    app: nginx
   ports:
     - protocol: TCP
       port: 80
