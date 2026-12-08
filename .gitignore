@@ -1,0 +1,23 @@
+
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+
+# Credentials and sensitive files
+Creds.txt
+credentials*
+secrets*
+*.pem
+*.key
+cloud-project-key
+kubeconfig*
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
