@@ -1,4 +1,4 @@
-# CloudOps — Automated AWS Infrastructure & Self-Healing GitOps
+# CloudOps - Automated AWS Infrastructure & Self-Healing GitOps
 
 A hands-on Cloud Engineering portfolio project demonstrating infrastructure as code, Kubernetes container orchestration, automated GitOps delivery, configuration drift correction and operational troubleshooting on AWS.
 
